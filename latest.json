@@ -1,9 +1,9 @@
 {
-  "version": "v1.0.0",
-  "notes": "• 小羊 XiaoYang 专属恋爱小手机 v1.0.0 首发：\n• 1:1 复刻森潭黑猫毛玻璃桌面、衬线实时秒表时钟与半透明白线图标\n• 仿微信 1v1 深度聊天：直连官方 Gemini 4 Neon（默认 medium 思考），支持真人短句连发、自定义聊天壁纸、发图识图、自定义拍一拍文案、害羞撤回、红包卡片、引用回复与自定义表情包\n• 本地 SQLite 分层记忆库（xiaoyang.db）+ 每日摘要 + 纪念日 + 零消耗本地门控后台主动发消息通知",
-  "apkSize": 3153273,
-  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v1.0.0/xiaoyang-app.apk",
-  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v1.0.0/apk/xiaoyang-app.apk",
-  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v1.0.0/apk/xiaoyang-app.apk",
-  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v1.0.0"
+  "version": "v2.0.0",
+  "notes": "• 小羊 XiaoYang v2.0.0 全感官陪伴大版本：\n• 锁屏升级为丝滑「上滑解锁」手势（跟手阻尼位移 + 惯性解锁）\n• 新增「朋友圈」子应用：支持双方发图文动态、AI 生成生活配图、点赞与评论楼中楼互动\n• 新增「TA 的私密日记本 & 关于你的备忘录」：结合今日对话自动生成 TA 第一视角日记与碎碎念，支持语音朗读\n• 新增「共享相册」：自动归档微信聊天照片、朋友圈配图与 AI 生活照\n• 接入 Gemini 3.8 Flash TTS：支持微信气泡「🔊 听 TA 念」与桌面「电话」沉浸式语音通话\n• 接入 Nano Banana 2.1 AI 生图：在「TA 的档案」上传定妆参考图即可固定长相，随时让 TA 拍生活照发给你\n• 新增安卓真机桌面小组件「小羊 · 恋爱状态卡片」：真机主屏实时显示恋爱天数、小羊状态与最新悄悄话\n• 直接覆盖安装即可，v1 本地聊天记录、记忆库与设置 100% 无损保留",
+  "apkSize": 3190521,
+  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.0.0/xiaoyang-app.apk",
+  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.0.0/apk/xiaoyang-app.apk",
+  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.0.0/apk/xiaoyang-app.apk",
+  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.0.0"
 }
