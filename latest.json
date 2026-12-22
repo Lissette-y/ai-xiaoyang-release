@@ -1,0 +1,9 @@
+{
+  "version": "v1.0.0",
+  "notes": "• 小羊 XiaoYang 专属恋爱小手机 v1.0.0 首发：\n• 1:1 复刻森潭黑猫毛玻璃桌面、衬线实时秒表时钟与半透明白线图标\n• 仿微信 1v1 深度聊天：直连官方 Gemini 4 Neon（默认 medium 思考），支持真人短句连发、自定义聊天壁纸、发图识图、自定义拍一拍文案、害羞撤回、红包卡片、引用回复与自定义表情包\n• 本地 SQLite 分层记忆库（xiaoyang.db）+ 每日摘要 + 纪念日 + 零消耗本地门控后台主动发消息通知",
+  "apkSize": 3153273,
+  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v1.0.0/xiaoyang-app.apk",
+  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v1.0.0/apk/xiaoyang-app.apk",
+  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v1.0.0/apk/xiaoyang-app.apk",
+  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v1.0.0"
+}
