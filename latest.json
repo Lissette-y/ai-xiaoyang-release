@@ -1,9 +1,9 @@
 {
-  "version": "v2.1.0",
-  "notes": "• 小羊 XiaoYang v2.1.0 旗舰级丝滑手势手感 + 独立壁纸：\n• 新增「锁屏壁纸」与「桌面壁纸」完全独立自定义（与聊天壁纸三套分开管理，上滑解锁时两张壁纸丝滑缩放过渡）\n• 复刻真机全面屏弹簧操作手感：\n  - 图标原位弹簧展开打开 App / 缩放收拢回图标\n  - 底部小白条跟手上滑回桌面，上滑停顿唤起横向滑动「多任务后台卡片」与一键清理\n  - 屏幕左侧边缘右滑跟手返回桌面（带侧边微光返回指示）\n  - 顶部下拉呼出毛玻璃「控制中心」（快捷切勿扰、主动消息、写日记、发动态、锁屏）\n  - 「快捷工具」升级为全屏背景模糊弹簧展开大文件夹\n  - 主桌面支持左右丝滑双屏滑动（第一屏森潭黑猫留白 + 第二屏精致双小组件卡片）\n  - 接入安卓原生轻震动触感反馈，每次滑动与点击都清脆跟手",
-  "apkSize": 3200621,
-  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.1.0/xiaoyang-app.apk",
-  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.1.0/apk/xiaoyang-app.apk",
-  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.1.0/apk/xiaoyang-app.apk",
-  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.1.0"
+  "version": "v2.2.0",
+  "notes": "• 小羊 XiaoYang v2.2.0 双库记忆架构（动态按话题召回 + 无损合并 AI 读取库）：\n• 新增独立只读「AI 读取库 (memory_index)」：一键用轻量模型把零碎/重复记忆合并精炼并生成检索关键词，绝不删除或修改你可见的任何一条「原记忆」\n• 升级两段式动态召回记忆引擎：\n  - 常驻核心层：固定前缀仅保留置顶与高重要度 Top 15 核心记忆，稳稳吃满 Gemini 4 Neon 95% 隐式缓存折扣\n  - 动态话题召回层：根据当前对话话题在手机本地零消耗检索 Top 8 相关历史记忆，百条千条记忆也能精准想起且绝不撑爆上下文\n• 记忆库 App 升级为三栏视图：原记忆（珍藏原件）/ AI 读取库（精炼索引 + 关键词标签）/ 每日摘要\n• 直接覆盖安装即可，v1/v2 所有聊天记录与原记忆 100% 无损保留",
+  "apkSize": 3209609,
+  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.2.0/xiaoyang-app.apk",
+  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.2.0/apk/xiaoyang-app.apk",
+  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.2.0/apk/xiaoyang-app.apk",
+  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.2.0"
 }
