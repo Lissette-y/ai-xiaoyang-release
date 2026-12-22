@@ -1,9 +1,9 @@
 {
-  "version": "v2.0.0",
-  "notes": "• 小羊 XiaoYang v2.0.0 全感官陪伴大版本：\n• 锁屏升级为丝滑「上滑解锁」手势（跟手阻尼位移 + 惯性解锁）\n• 新增「朋友圈」子应用：支持双方发图文动态、AI 生成生活配图、点赞与评论楼中楼互动\n• 新增「TA 的私密日记本 & 关于你的备忘录」：结合今日对话自动生成 TA 第一视角日记与碎碎念，支持语音朗读\n• 新增「共享相册」：自动归档微信聊天照片、朋友圈配图与 AI 生活照\n• 接入 Gemini 3.8 Flash TTS：支持微信气泡「🔊 听 TA 念」与桌面「电话」沉浸式语音通话\n• 接入 Nano Banana 2.1 AI 生图：在「TA 的档案」上传定妆参考图即可固定长相，随时让 TA 拍生活照发给你\n• 新增安卓真机桌面小组件「小羊 · 恋爱状态卡片」：真机主屏实时显示恋爱天数、小羊状态与最新悄悄话\n• 直接覆盖安装即可，v1 本地聊天记录、记忆库与设置 100% 无损保留",
-  "apkSize": 3190521,
-  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.0.0/xiaoyang-app.apk",
-  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.0.0/apk/xiaoyang-app.apk",
-  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.0.0/apk/xiaoyang-app.apk",
-  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.0.0"
+  "version": "v2.1.0",
+  "notes": "• 小羊 XiaoYang v2.1.0 旗舰级丝滑手势手感 + 独立壁纸：\n• 新增「锁屏壁纸」与「桌面壁纸」完全独立自定义（与聊天壁纸三套分开管理，上滑解锁时两张壁纸丝滑缩放过渡）\n• 复刻真机全面屏弹簧操作手感：\n  - 图标原位弹簧展开打开 App / 缩放收拢回图标\n  - 底部小白条跟手上滑回桌面，上滑停顿唤起横向滑动「多任务后台卡片」与一键清理\n  - 屏幕左侧边缘右滑跟手返回桌面（带侧边微光返回指示）\n  - 顶部下拉呼出毛玻璃「控制中心」（快捷切勿扰、主动消息、写日记、发动态、锁屏）\n  - 「快捷工具」升级为全屏背景模糊弹簧展开大文件夹\n  - 主桌面支持左右丝滑双屏滑动（第一屏森潭黑猫留白 + 第二屏精致双小组件卡片）\n  - 接入安卓原生轻震动触感反馈，每次滑动与点击都清脆跟手",
+  "apkSize": 3200621,
+  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.1.0/xiaoyang-app.apk",
+  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.1.0/apk/xiaoyang-app.apk",
+  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.1.0/apk/xiaoyang-app.apk",
+  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.1.0"
 }
