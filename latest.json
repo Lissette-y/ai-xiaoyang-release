@@ -1,9 +1,9 @@
 {
-  "version": "v2.3.4",
-  "notes": "• 小羊 XiaoYang v2.3.4 隐私清理与无损升级加固：\n• 移除所有内置预填人设、记忆、偏好、禁忌与纪念日默认值，改为空值/通用占位符，由用户本地自由填写\n• 严格加固本地数据库初始化与升级逻辑：仅在首次安装无本地记录时写入通用默认值，版本覆盖升级绝不覆盖手机内已保存的档案、记忆库、纪念日、聊天记录、壁纸与 API Key\n• 完整保留「小剧场」长对话演绎模块、经典微信风朋友圈与像素简笔画小羊应用图标",
-  "apkSize": 3230134,
-  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.3.4/xiaoyang-app.apk",
-  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.3.4/apk/xiaoyang-app.apk",
-  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.3.4/apk/xiaoyang-app.apk",
-  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.3.4"
+  "version": "v2.3.5",
+  "notes": "• 小羊 XiaoYang v2.3.5 稳定性、安全备份与省额深度加固：\n• 导出 JSON 备份时自动剔除 API Key 防止密钥泄露，并新增「纯文本轻量备份」选项（导入纯文本备份时自动保留手机已有壁纸、头像与 API Key）\n• 新增「微信闲聊」与「小剧场」独立思考深度设置，日常闲聊可切 low 更快更省，小剧场单独开 medium/high\n• 全部 4 项模型（主聊 / 记忆 / 语音 TTS / 生图）均支持手动自由输入模型 ID，未来官方更新模型随时秒切\n• 网络瞬断自动最多重试 1 次（不死循环、不重试 4xx），微信与小剧场发送失败绝不吞字，直接提供一键「点击重试 / 重新生成」\n• 设置页新增极简「今日 API 调用统计」及一键直达安卓「电池/后台白名单」设置入口",
+  "apkSize": 3232470,
+  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.3.5/xiaoyang-app.apk",
+  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.3.5/apk/xiaoyang-app.apk",
+  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.3.5/apk/xiaoyang-app.apk",
+  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.3.5"
 }
