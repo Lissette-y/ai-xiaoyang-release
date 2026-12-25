@@ -1,9 +1,9 @@
 {
-  "version": "v2.2.1",
-  "notes": "• 小羊 XiaoYang v2.2.1 真人聊天感深度调优：\n• 防“报菜名式秀记忆”：收紧动态召回为精准 Top 4（阈值提高到 3.0），并移至近期对话之前降低近因抢镜，让记忆成为潜意识背景，想到才顺口轻带一句\n• 新增「真人自然岔题」节奏引擎：认真倾诉/情绪低落/问正事时 100% 专注当下；轻松闲聊或话题自然收尾时，偶尔会像真人一样先接完当前这句，再另起气泡随口岔开分享身边小事或突发念头\n• 去除机械式“每轮必反问”的客服聊天感，回复节奏更松弛自然",
-  "apkSize": 3211065,
-  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.2.1/xiaoyang-app.apk",
-  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.2.1/apk/xiaoyang-app.apk",
-  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.2.1/apk/xiaoyang-app.apk",
-  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.2.1"
+  "version": "v2.3.4",
+  "notes": "• 小羊 XiaoYang v2.3.4 隐私清理与无损升级加固：\n• 移除所有内置预填人设、记忆、偏好、禁忌与纪念日默认值，改为空值/通用占位符，由用户本地自由填写\n• 严格加固本地数据库初始化与升级逻辑：仅在首次安装无本地记录时写入通用默认值，版本覆盖升级绝不覆盖手机内已保存的档案、记忆库、纪念日、聊天记录、壁纸与 API Key\n• 完整保留「小剧场」长对话演绎模块、经典微信风朋友圈与像素简笔画小羊应用图标",
+  "apkSize": 3230134,
+  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.3.4/xiaoyang-app.apk",
+  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.3.4/apk/xiaoyang-app.apk",
+  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.3.4/apk/xiaoyang-app.apk",
+  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.3.4"
 }
