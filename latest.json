@@ -1,9 +1,9 @@
 {
-  "version": "v2.3.6",
-  "notes": "• 小羊 XiaoYang v2.3.6 底层稳定性与细节全面打磨：\n• 独立绘制纯线稿透明镂空状态栏小羊通知图标（不再显示实心色块）\n• 微信聊天新增「↑ 加载更早消息」分页加载，并将切回 App 同步改为轻量增量拉取，图片再多也不卡顿\n• 备份导出改为后台线程异步写入防卡死，恢复备份后自动刷新桌面小组件与后台调度\n• 数据库 runtime 写入全面加锁并改为字段级合并，杜绝多线程并发互相覆盖状态/壁纸/统计计数\n• 关闭「主动找你」后彻底取消后台定时调度，省电更干净；微信与小剧场新增实时草稿自动保存防丢字\n• 语音 TTS 与 AI 生图同步补上最多 1 次网络瞬断自动重试；升级构建工作流消除弃用警告",
-  "apkSize": 3235926,
-  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.3.6/xiaoyang-app.apk",
-  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.3.6/apk/xiaoyang-app.apk",
-  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.3.6/apk/xiaoyang-app.apk",
-  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.3.6"
+  "version": "v2.3.7",
+  "notes": "• 小羊 XiaoYang v2.3.7 长期稳定版收口打磨：\n• 清空聊天记录、删除/清空小剧场新增防误触二次确认，避免手滑丢失对话\n• 微信与小剧场统一接入 15 条上限的全局 LRU 语音播放缓存，重听不重复扣费且不再叠音\n• 微信输入框底部增加全面屏手势条避让，弹起键盘自动贴底不遮挡最新气泡\n• 小剧场「⚙ 剧场设定」内新增思考深度快捷切换（low / medium / high）\n• 备份导入前增加格式防呆校验，防止误选非备份 JSON 文件；统一通话默认称呼占位",
+  "apkSize": 3236642,
+  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.3.7/xiaoyang-app.apk",
+  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.3.7/apk/xiaoyang-app.apk",
+  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.3.7/apk/xiaoyang-app.apk",
+  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.3.7"
 }
