@@ -1,9 +1,9 @@
 {
-  "version": "v2.3.5",
-  "notes": "• 小羊 XiaoYang v2.3.5 稳定性、安全备份与省额深度加固：\n• 导出 JSON 备份时自动剔除 API Key 防止密钥泄露，并新增「纯文本轻量备份」选项（导入纯文本备份时自动保留手机已有壁纸、头像与 API Key）\n• 新增「微信闲聊」与「小剧场」独立思考深度设置，日常闲聊可切 low 更快更省，小剧场单独开 medium/high\n• 全部 4 项模型（主聊 / 记忆 / 语音 TTS / 生图）均支持手动自由输入模型 ID，未来官方更新模型随时秒切\n• 网络瞬断自动最多重试 1 次（不死循环、不重试 4xx），微信与小剧场发送失败绝不吞字，直接提供一键「点击重试 / 重新生成」\n• 设置页新增极简「今日 API 调用统计」及一键直达安卓「电池/后台白名单」设置入口",
-  "apkSize": 3232470,
-  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.3.5/xiaoyang-app.apk",
-  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.3.5/apk/xiaoyang-app.apk",
-  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.3.5/apk/xiaoyang-app.apk",
-  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.3.5"
+  "version": "v2.3.6",
+  "notes": "• 小羊 XiaoYang v2.3.6 底层稳定性与细节全面打磨：\n• 独立绘制纯线稿透明镂空状态栏小羊通知图标（不再显示实心色块）\n• 微信聊天新增「↑ 加载更早消息」分页加载，并将切回 App 同步改为轻量增量拉取，图片再多也不卡顿\n• 备份导出改为后台线程异步写入防卡死，恢复备份后自动刷新桌面小组件与后台调度\n• 数据库 runtime 写入全面加锁并改为字段级合并，杜绝多线程并发互相覆盖状态/壁纸/统计计数\n• 关闭「主动找你」后彻底取消后台定时调度，省电更干净；微信与小剧场新增实时草稿自动保存防丢字\n• 语音 TTS 与 AI 生图同步补上最多 1 次网络瞬断自动重试；升级构建工作流消除弃用警告",
+  "apkSize": 3235926,
+  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.3.6/xiaoyang-app.apk",
+  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.3.6/apk/xiaoyang-app.apk",
+  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.3.6/apk/xiaoyang-app.apk",
+  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.3.6"
 }
