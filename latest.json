@@ -1,9 +1,9 @@
 {
-  "version": "v2.4.2",
-  "notes": "• 小羊 XiaoYang v2.4.2 微信体验、钱包精度与统计全面优化：\n• 微信连发合批等待（防抖缓冲）：像真人微信一样支持连发 2～3 句再等 TA 一次读完统一回复，打字时自动顺延倒计时，也可一键「立即让TA回」；在 TA 回复期间发出的新消息也会自动排队绝不吞字，默认 2.5 秒（可在「设置」自由调节或关闭）\n• 本地聊天记录关键词搜索：微信右上角「··· → 搜索聊天记录」支持纯本地 SQLite 秒搜历史消息（0 token 消耗），高亮关键词并支持点击一键定位跳转（旧消息自动加载并闪烁高亮）\n• 红包与账单精确 ID 绑定：为 TA 发出的每一个红包绑定独立账单 ID，彻底防止同轮多红包领取串单或重复入账；同步修复后台主动消息仅填备注时的红包边界问题\n• 钱包按月份切换历史账单：支持在钱包里按月份横向切换（含「全部月份」），并自动汇总所选月份的总支出与领回红包小计\n• 补全今日 API 调用统计：将朋友圈发帖、评论、私密日记、备忘录与语音通话全部纳入每日调用统计，账目更准确\n• 聊天壁纸暗度与模糊微调：支持为自定义聊天壁纸实时调节暗度遮罩（0%~75%）与柔焦模糊（0~12px），兼顾美观与气泡文字清晰度",
-  "apkSize": 3264021,
-  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.4.2/xiaoyang-app.apk",
-  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.4.2/apk/xiaoyang-app.apk",
-  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.4.2/apk/xiaoyang-app.apk",
-  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.4.2"
+  "version": "v2.4.3",
+  "notes": "• 小羊 XiaoYang v2.4.3 微信连发防抖体验打磨：\n• 输入框非空自动暂停倒计时：发出一条消息进入连发缓冲后，只要输入框里还有正在打的字（含中文拼音输入中）或待发图片，倒计时会自动暂停等你慢慢想、慢慢写；等你发完或清空输入框后，再重新开始 2.5 秒倒计时\n• 随时可控：暂停期间点右侧「先让TA回」或直接返回桌面，会立刻让 TA 回复已发出的消息（输入框草稿仍安全保留）\n• 保留全部 v2.4.2 新功能（本地聊天关键词搜索、红包精确账单绑定、钱包按月查看、完整今日 API 统计、聊天壁纸暗度/模糊滑块），无损覆盖安装",
+  "apkSize": 3264337,
+  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.4.3/xiaoyang-app.apk",
+  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.4.3/apk/xiaoyang-app.apk",
+  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.4.3/apk/xiaoyang-app.apk",
+  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.4.3"
 }
