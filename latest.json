@@ -1,9 +1,9 @@
 {
-  "version": "v2.4.1",
-  "notes": "• 小羊 XiaoYang v2.4.1 钱包托管拨款流程与聊天阈值提醒优化：\n• 零花钱托管与拨款闭环：每月月初零花钱总额默认全额归入 TA 代管，你的手头零花钱从 ¥0 起步；TA 给你发红包拨款、你点开领取后才会真实存入「我的手头零花钱」\n• 审批自动扣款：TA 批准你的花钱申请（或口头报备消费）后，自动从「我的手头零花钱」扣除该笔金额；若你手头余额不够但 TA 同意，TA 还可以在同一轮顺手发红包给你拨款，领完自动补平\n• 聊到花钱才触发的自定义阈值提醒：支持在钱包里自由设定提醒阈值（默认 30%，可调 5%~90%）；仅当你和 TA 聊到花钱、购物、红包、零花钱等相关话题且本月总剩余比例低于设定阈值时，TA 才会自然提醒你理财，移除后台无故推送的理财提醒\n• 无损覆盖升级：保留原有应用签名与本地 SQLite 数据，已有聊天、记忆、壁纸与配置零丢失",
-  "apkSize": 3257561,
-  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.4.1/xiaoyang-app.apk",
-  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.4.1/apk/xiaoyang-app.apk",
-  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.4.1/apk/xiaoyang-app.apk",
-  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.4.1"
+  "version": "v2.4.2",
+  "notes": "• 小羊 XiaoYang v2.4.2 微信体验、钱包精度与统计全面优化：\n• 微信连发合批等待（防抖缓冲）：像真人微信一样支持连发 2～3 句再等 TA 一次读完统一回复，打字时自动顺延倒计时，也可一键「立即让TA回」；在 TA 回复期间发出的新消息也会自动排队绝不吞字，默认 2.5 秒（可在「设置」自由调节或关闭）\n• 本地聊天记录关键词搜索：微信右上角「··· → 搜索聊天记录」支持纯本地 SQLite 秒搜历史消息（0 token 消耗），高亮关键词并支持点击一键定位跳转（旧消息自动加载并闪烁高亮）\n• 红包与账单精确 ID 绑定：为 TA 发出的每一个红包绑定独立账单 ID，彻底防止同轮多红包领取串单或重复入账；同步修复后台主动消息仅填备注时的红包边界问题\n• 钱包按月份切换历史账单：支持在钱包里按月份横向切换（含「全部月份」），并自动汇总所选月份的总支出与领回红包小计\n• 补全今日 API 调用统计：将朋友圈发帖、评论、私密日记、备忘录与语音通话全部纳入每日调用统计，账目更准确\n• 聊天壁纸暗度与模糊微调：支持为自定义聊天壁纸实时调节暗度遮罩（0%~75%）与柔焦模糊（0~12px），兼顾美观与气泡文字清晰度",
+  "apkSize": 3264021,
+  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.4.2/xiaoyang-app.apk",
+  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.4.2/apk/xiaoyang-app.apk",
+  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.4.2/apk/xiaoyang-app.apk",
+  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.4.2"
 }
