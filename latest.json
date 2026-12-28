@@ -1,9 +1,9 @@
 {
-  "version": "v2.4.4",
-  "notes": "• 小羊 XiaoYang v2.4.4 微信界面清爽化与原生感长按气泡菜单：\n• 移除重试按钮与「加载更早消息」外层多余的半透明灰色底框，按钮视觉干净清爽\n• 移除每条消息下常驻的「听TA念」小按钮，还原纯净微信聊天气泡界面\n• 仿微信黑色悬浮长按菜单：长按任意消息气泡在气泡正上方（或下方）弹出精致深灰悬浮图标菜单（复制 / 引用 / 播放语音 / 撤回 / 删除），带小三角指向与触感反馈\n• 保留全部既有数据与签名配置，支持直接无损覆盖安装",
-  "apkSize": 3265789,
-  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.4.4/xiaoyang-app.apk",
-  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.4.4/apk/xiaoyang-app.apk",
-  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.4.4/apk/xiaoyang-app.apk",
-  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.4.4"
+  "version": "v2.4.5",
+  "notes": "• 小羊 XiaoYang v2.4.5 语音停止条、0 额度语音输入、隐私密码锁与模型快捷切换：\n• 语音播放迷你停止条：播放任意 TTS 语音（微信长按播放、私密日记、小剧场、语音通话）时顶部自动浮现「🔊 正在播放… [停止]」胶囊条，随时一键打断停止，播完自动收起\n• 0 额外额度「开口说话」语音转文字输入：在微信输入框左侧与「语音通话」输入框左侧新增 🎤 麦克风按钮，调用安卓系统原生语音识别免费转成文字（不消耗 Gemini API 额度）\n• 可选 4 位数字隐私密码锁：在「设置 → 外观与独立壁纸」中可随时开启/修改/关闭 4 位数字锁屏密码，启动小手机或手动锁屏后需验证密码解锁，守护私密空间\n• 修复安卓 WebView 下模型与声线无法下拉选择的问题：为主聊模型、记忆模型、TTS 模型、AI 生图模型全面新增一键切换胶囊按钮，为 11 种 TA 声线改为原生下拉选择器，并继续保留自由手填自定义模型/声线 ID 能力\n• 保留全部既有本地数据与签名，支持无损覆盖升级",
+  "apkSize": 3271625,
+  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.4.5/xiaoyang-app.apk",
+  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.4.5/apk/xiaoyang-app.apk",
+  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.4.5/apk/xiaoyang-app.apk",
+  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.4.5"
 }
