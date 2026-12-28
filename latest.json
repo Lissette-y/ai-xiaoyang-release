@@ -1,9 +1,9 @@
 {
-  "version": "v2.4.3",
-  "notes": "• 小羊 XiaoYang v2.4.3 微信连发防抖体验打磨：\n• 输入框非空自动暂停倒计时：发出一条消息进入连发缓冲后，只要输入框里还有正在打的字（含中文拼音输入中）或待发图片，倒计时会自动暂停等你慢慢想、慢慢写；等你发完或清空输入框后，再重新开始 2.5 秒倒计时\n• 随时可控：暂停期间点右侧「先让TA回」或直接返回桌面，会立刻让 TA 回复已发出的消息（输入框草稿仍安全保留）\n• 保留全部 v2.4.2 新功能（本地聊天关键词搜索、红包精确账单绑定、钱包按月查看、完整今日 API 统计、聊天壁纸暗度/模糊滑块），无损覆盖安装",
-  "apkSize": 3264337,
-  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.4.3/xiaoyang-app.apk",
-  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.4.3/apk/xiaoyang-app.apk",
-  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.4.3/apk/xiaoyang-app.apk",
-  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.4.3"
+  "version": "v2.4.4",
+  "notes": "• 小羊 XiaoYang v2.4.4 微信界面清爽化与原生感长按气泡菜单：\n• 移除重试按钮与「加载更早消息」外层多余的半透明灰色底框，按钮视觉干净清爽\n• 移除每条消息下常驻的「听TA念」小按钮，还原纯净微信聊天气泡界面\n• 仿微信黑色悬浮长按菜单：长按任意消息气泡在气泡正上方（或下方）弹出精致深灰悬浮图标菜单（复制 / 引用 / 播放语音 / 撤回 / 删除），带小三角指向与触感反馈\n• 保留全部既有数据与签名配置，支持直接无损覆盖安装",
+  "apkSize": 3265789,
+  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.4.4/xiaoyang-app.apk",
+  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.4.4/apk/xiaoyang-app.apk",
+  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.4.4/apk/xiaoyang-app.apk",
+  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.4.4"
 }
