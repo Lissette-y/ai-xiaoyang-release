@@ -1,9 +1,9 @@
 {
-  "version": "v2.4.7",
-  "notes": "• 小羊 XiaoYang v2.4.7 精简界面与微信按需长文本创作：\n• 移除了独立的「小剧场」模块与冗余设置项，界面更轻巧聚焦\n• 桌面第一页原「小剧场」位置直接升级为「我们的钱包」快捷入口，第二页补位「语音通话」，日常使用更顺手\n• 微信回复规则升级：日常默认 1～40 字自然短气泡（如「嗯」「好呀」或轻松短句，不乱飙长文）；当对方明确要求长文本创作、写故事或深度展开时，自动放开字数限制完整输出（同步延长请求超时至 120 秒）\n• 保持原有本地 SQLite 数据库结构与签名完全兼容，无损覆盖升级",
-  "apkSize": 3259948,
-  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.4.7/xiaoyang-app.apk",
-  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.4.7/apk/xiaoyang-app.apk",
-  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.4.7/apk/xiaoyang-app.apk",
-  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.4.7"
+  "version": "v2.4.8",
+  "notes": "• 小羊 XiaoYang v2.4.8 支持 TA 在聊天中动态调增/调减你的零花钱额度：\n• 聊天自动调额（借钱/还钱/兼职提额全闭环）：在微信里跟 TA 报备「借给朋友 300 块」，TA 会自动帮你从本月额度里扣减 ¥300（不误算为消费支出）；朋友还钱后再告诉 TA，TA 会自动把 ¥300 加回本月额度；兼职赚钱或发奖金告诉 TA，TA 也能主动给你临时提额\n• 智能区分「本月临时调额」与「固定月额度」：借钱/还钱/兼职默认走「本月临时调额」，次月 1 号自动恢复你的固定基础月额；若明确要求永久改固定月额度，TA 也能直接调整\n• 流水清晰标注 + 精确回滚：钱包「拨款/调额」流水清晰展示每次提额/减额原因，删除任意调额流水可 100% 精确回滚代管余额与手头零花钱\n• 保持原有签名与本地 SQLite 完全兼容，无损覆盖升级",
+  "apkSize": 3265092,
+  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.4.8/xiaoyang-app.apk",
+  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.4.8/apk/xiaoyang-app.apk",
+  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.4.8/apk/xiaoyang-app.apk",
+  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.4.8"
 }
