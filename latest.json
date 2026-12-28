@@ -1,9 +1,9 @@
 {
-  "version": "v2.4.0",
-  "notes": "• 小羊 XiaoYang v2.4.0 全新「我们的钱包 & 理财审批」系统：\n• 双账户零花钱管理：自由设置「我的月度零花钱总额」（跨月自动重置）与「TA 的专属额度」，实时对比消费进度与本月时间进度，自动算出剩余天数建议日均预算\n• 真实红包联动：你给 TA 发红包或充额度会真实存入 TA 的小金库；TA 想给你买礼物或发红包时也会真实从专属余额扣款（不超额凭空造钱），领取后自动记账\n• 微信消费报备与 TA 审批：点击微信「＋ → 申请花钱」发出零花钱报备单（或口头跟 TA 商量买东西），TA 会结合你的剩余预算与消费速度决定批准/驳回并实时盖章记账，心疼时还能从自己小金库发红包贴补你\n• 主动理财监督提醒：花钱速度明显超前或剩余不足 20% 时，后台定时管家会主动发微信提醒你控制花钱节奏（每日最多提醒 1 次，可随时在钱包内开关）\n• 完整纳入本地 SQLite（v6 无损升级）与 JSON 备份/恢复",
-  "apkSize": 3256361,
-  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.4.0/xiaoyang-app.apk",
-  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.4.0/apk/xiaoyang-app.apk",
-  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.4.0/apk/xiaoyang-app.apk",
-  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.4.0"
+  "version": "v2.4.1",
+  "notes": "• 小羊 XiaoYang v2.4.1 钱包托管拨款流程与聊天阈值提醒优化：\n• 零花钱托管与拨款闭环：每月月初零花钱总额默认全额归入 TA 代管，你的手头零花钱从 ¥0 起步；TA 给你发红包拨款、你点开领取后才会真实存入「我的手头零花钱」\n• 审批自动扣款：TA 批准你的花钱申请（或口头报备消费）后，自动从「我的手头零花钱」扣除该笔金额；若你手头余额不够但 TA 同意，TA 还可以在同一轮顺手发红包给你拨款，领完自动补平\n• 聊到花钱才触发的自定义阈值提醒：支持在钱包里自由设定提醒阈值（默认 30%，可调 5%~90%）；仅当你和 TA 聊到花钱、购物、红包、零花钱等相关话题且本月总剩余比例低于设定阈值时，TA 才会自然提醒你理财，移除后台无故推送的理财提醒\n• 无损覆盖升级：保留原有应用签名与本地 SQLite 数据，已有聊天、记忆、壁纸与配置零丢失",
+  "apkSize": 3257561,
+  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.4.1/xiaoyang-app.apk",
+  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.4.1/apk/xiaoyang-app.apk",
+  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.4.1/apk/xiaoyang-app.apk",
+  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.4.1"
 }
