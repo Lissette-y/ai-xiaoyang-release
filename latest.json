@@ -1,9 +1,9 @@
 {
-  "version": "v2.3.7",
-  "notes": "• 小羊 XiaoYang v2.3.7 长期稳定版收口打磨：\n• 清空聊天记录、删除/清空小剧场新增防误触二次确认，避免手滑丢失对话\n• 微信与小剧场统一接入 15 条上限的全局 LRU 语音播放缓存，重听不重复扣费且不再叠音\n• 微信输入框底部增加全面屏手势条避让，弹起键盘自动贴底不遮挡最新气泡\n• 小剧场「⚙ 剧场设定」内新增思考深度快捷切换（low / medium / high）\n• 备份导入前增加格式防呆校验，防止误选非备份 JSON 文件；统一通话默认称呼占位",
-  "apkSize": 3236642,
-  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.3.7/xiaoyang-app.apk",
-  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.3.7/apk/xiaoyang-app.apk",
-  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.3.7/apk/xiaoyang-app.apk",
-  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.3.7"
+  "version": "v2.4.0",
+  "notes": "• 小羊 XiaoYang v2.4.0 全新「我们的钱包 & 理财审批」系统：\n• 双账户零花钱管理：自由设置「我的月度零花钱总额」（跨月自动重置）与「TA 的专属额度」，实时对比消费进度与本月时间进度，自动算出剩余天数建议日均预算\n• 真实红包联动：你给 TA 发红包或充额度会真实存入 TA 的小金库；TA 想给你买礼物或发红包时也会真实从专属余额扣款（不超额凭空造钱），领取后自动记账\n• 微信消费报备与 TA 审批：点击微信「＋ → 申请花钱」发出零花钱报备单（或口头跟 TA 商量买东西），TA 会结合你的剩余预算与消费速度决定批准/驳回并实时盖章记账，心疼时还能从自己小金库发红包贴补你\n• 主动理财监督提醒：花钱速度明显超前或剩余不足 20% 时，后台定时管家会主动发微信提醒你控制花钱节奏（每日最多提醒 1 次，可随时在钱包内开关）\n• 完整纳入本地 SQLite（v6 无损升级）与 JSON 备份/恢复",
+  "apkSize": 3256361,
+  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.4.0/xiaoyang-app.apk",
+  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.4.0/apk/xiaoyang-app.apk",
+  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.4.0/apk/xiaoyang-app.apk",
+  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.4.0"
 }
