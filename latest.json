@@ -1,9 +1,9 @@
 {
-  "version": "v2.7.2",
-  "notes": "• 小羊 XiaoYang v2.7.2 取消子应用底部模拟返回横条：\n• 移除子应用底部的模拟横条，彻底解决打字弹键盘时横条浮在输入法上方的问题\n• 保留左上角「‹ 桌面」、左边缘侧滑返回、手机系统返回手势及下拉控制中心多任务入口；桌面与锁屏指示条不变\n• 保留原有签名、版本号递增、DB v8 与全部本地数据",
-  "apkSize": 3308812,
-  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.7.2/xiaoyang-app.apk",
-  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.7.2/apk/xiaoyang-app.apk",
-  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.7.2/apk/xiaoyang-app.apk",
-  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.7.2"
+  "version": "v2.8.0",
+  "notes": "• 小羊 XiaoYang v2.8.0 代码质量全面优化与三项实用新功能：\n• 返回键完善：支持优先关闭微信气泡长按菜单与 4 位隐私锁屏密码盘\n• 增量同步完善：后台自动写完日记或发完朋友圈后，切回前台自动增量刷新列表\n• 钱包删除联动：删除尚未还清的「待收回借款」时自动回滚关联的额度扣减，避免重复调整\n• 自动日记门槛校准：按真实「你来我往」对话轮数满 5 轮计数（而非单边连发 5 条气泡）\n• 性能与存储优化：SQLite 开启 WAL 日志模式；透明 PNG 压缩为 JPEG 时自动铺白底；移除启动时对旧小剧场表的无效查询（保留表与老备份兼容）\n• 新增钱包「上月复盘」可折叠卡片：一键统计上月支出、双配额守住情况与冷静箱省下金额，并可发到微信让 TA 复盘夸夸\n• 新增日记本「情绪日历」标签页：月历直观展示每天的日记与摘要心情，点日期即可翻看与朗读\n• 新增图片「保存到手机相册」：聊天查看大图与共享相册预览均支持一键保存至 Pictures/XiaoYang\n• 保留原有签名、版本号递增、DB v8 与全部本地数据",
+  "apkSize": 3313708,
+  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.8.0/xiaoyang-app.apk",
+  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.8.0/apk/xiaoyang-app.apk",
+  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.8.0/apk/xiaoyang-app.apk",
+  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.8.0"
 }
