@@ -1,9 +1,9 @@
 {
-  "version": "v2.5.0",
-  "notes": "• 小羊 XiaoYang v2.5.0 借出待收回清单、微信收藏/重说与可选自动日记/朋友圈：\n• 钱包「待收回 / 借出清单」：聊天里报备借钱给朋友时自动记入待收回清单并扣减本月额度，朋友还钱告诉 TA 或在钱包里点「✓ 已还清」即可自动结清并加回本月额度；也支持手动「＋ 记借出」\n• 微信长按悬浮菜单新增「收藏」与「重说」：\n  - 任意消息可长按一键存入「心动收藏本」（不占记忆库上下文，可从微信右上角「···」或桌面「快捷工具」随时翻阅、复制与播放语音）\n  - 长按 TA 最新一轮回复新增「重说」，自动撤回该轮回复与对应账单/红包变动后重新生成\n• 可选「睡前自动写日记」与「低频自动发朋友圈」（默认关闭，可在「设置 → 主动发消息」开启）：\n  - 睡前自动日记：每晚 21:30 后仅当当天聊天满 5 轮时自动写 1 篇私密日记，少于 5 轮自动跳过不耗额度\n  - 低频自发朋友圈：每 2～3 天挑一个白天发 1 条纯文字生活动态（约 ¥1/月）\n• 本地 SQLite 无损升级至 v7（完整纳入 JSON 备份与恢复），保留原有签名与全部既有数据",
-  "apkSize": 3274456,
-  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.5.0/xiaoyang-app.apk",
-  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.5.0/apk/xiaoyang-app.apk",
-  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.5.0/apk/xiaoyang-app.apk",
-  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.5.0"
+  "version": "v2.6.0",
+  "notes": "• 小羊 XiaoYang v2.6.0 钱包分类配额、冲动冷静箱与消费统计升级：\n• 支出 5 分类与双配额进度条：新增日常饮食 / 外食零食 / 娱乐配额 / 学习与刚需 / 交通与日用 5 大分类；钱包首页实时展示娱乐配额（默认 ¥500）与外食零食配额（默认 ¥600）进度条（≥80% 预警、超额提示），上限均可在钱包设置中修改（填 0 不设限）\n• 「学习与刚需」不扣零花钱额度：默认开启（可在钱包设置随时开关）；学习资料、效率工具、话费电费、医疗等刚需支出记录为「不占额度」，不扣手头零花钱、不计入已花额度，删除流水时严格按入账标记精确回滚\n• 冲动冷静箱：深夜（22:00–06:00）发起消费申请时温和提醒并支持一键「先放冷静箱」（默认 12h，可选 24h）；钱包首页展示「和 TA 一起忍住省下 ¥xxx」累计正反馈，随时可标「不买了，省下」或带入发起申请；聊天中 TA 也可直接通过 add_cooldown 帮你将纠结物品放进冷静箱，点「重说」同步回滚\n• 新增「统计」标签页：钱包扩展为 4 列标签（全部流水 / 审批单 / 拨款调额 / 统计），跟随月份筛选实时查看 5 分类占比、常规 vs 深夜支出、工作日 vs 周末支出与冷静箱战绩\n• SQLite 无损升级至 v8，幂等增加分类字段与冷静箱表，兼容新旧 JSON 备份导入导出；保留原有签名与全部本地数据",
+  "apkSize": 3287244,
+  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.6.0/xiaoyang-app.apk",
+  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.6.0/apk/xiaoyang-app.apk",
+  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.6.0/apk/xiaoyang-app.apk",
+  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.6.0"
 }
