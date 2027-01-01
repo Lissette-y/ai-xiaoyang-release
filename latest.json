@@ -1,9 +1,9 @@
 {
-  "version": "v2.6.6",
-  "notes": "• 小羊 XiaoYang v2.6.6 更真实的动态回复节奏与长度：\n• 打破每轮固定 3～4 条气泡的机械感，改为根据情绪与语境大幅度动态调整条数与字数：\n• 冷战 / 赌气 / 犯困 / 简单附和时，只发 1 条极短气泡甚至单字（如「嗯」「哦」「行」「？」）\n• 日常闲聊在 1～3 条之间自然起伏；吵架理论 / 吃醋哄人 / 撩拨暧昧 / 深度走心 / 兴奋分享时自动解除字数限制，可发连贯分段长消息或 4～7 条短长交错气泡\n• 同步更新响应 Schema 描述；保留原有签名、版本号递增、DB v8 与全部本地数据",
-  "apkSize": 3302796,
-  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.6.6/xiaoyang-app.apk",
-  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.6.6/apk/xiaoyang-app.apk",
-  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.6.6/apk/xiaoyang-app.apk",
-  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.6.6"
+  "version": "v2.6.7",
+  "notes": "• 小羊 XiaoYang v2.6.7 省额度每日摘要回调、情绪连发去上限与记忆日期明确化：\n• 每日摘要恢复随日常记忆提炼顺带生成（零额外请求，更省额度），移除独立 23:59 定时任务\n• 进一步放开微信动态回复节奏：冷战/赌气时可只发 1 条极短或单字气泡；日常聊天自然起伏（可发 1～5 条多段）；吵架/吃醋/暧昧/强烈情绪时彻底取消条数与字数上限，可长文深说也可追着连发多条\n• 涉及日期事件的记忆自动换算为明确具体日期（如 YYYY-MM-DD），不再留下「昨天/明天/下周」等容易过期的模糊词，无损合并读取库时也会原样保留具体日期\n• 保留原有签名、版本号递增、DB v8 与全部本地数据",
+  "apkSize": 3297512,
+  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.6.7/xiaoyang-app.apk",
+  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.6.7/apk/xiaoyang-app.apk",
+  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.6.7/apk/xiaoyang-app.apk",
+  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.6.7"
 }
