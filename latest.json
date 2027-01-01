@@ -1,9 +1,9 @@
 {
-  "version": "v2.6.4",
-  "notes": "• 小羊 XiaoYang v2.6.4 撤回中止回复与红包 24 小时过期退回：\n• 撤回消息可停止生成回答：在 TA 正在输入回复或防抖倒计时期间长按「撤回」，会立即中止本次网络请求、清除输入中状态并丢弃迟到响应（不会改动钱包、消息或弹通知），也不会误伤之后新发的消息\n• 红包超过 24 小时未领取自动退回：TA 发出的红包若 24 小时内未领取，会自动标记为「已过期 · 已退回」，若属于当月则等额退回 TA 代管余额；钱包流水同步显示「已过期退回」，严格幂等不重复退回（删除已过期流水也不会重复退额）\n• 聊天卡片与 AI 感知同步更新，点击过期红包会提示已自动退回；保留原有签名、版本号递增与全部本地数据",
-  "apkSize": 3296672,
-  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.6.4/xiaoyang-app.apk",
-  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.6.4/apk/xiaoyang-app.apk",
-  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.6.4/apk/xiaoyang-app.apk",
-  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.6.4"
+  "version": "v2.6.5",
+  "notes": "• 小羊 XiaoYang v2.6.5 每日摘要改为每天 23:59 定时生成：\n• 解耦记忆提炼与每日摘要：日常自动/手动「提炼新记忆」仅负责长期记忆提取，不再提前生成或覆盖今日摘要\n• 新增独立 DailySummaryWorker：每天 23:59 自动汇总当日全部聊天记录生成「每日摘要」（当天无消息或已生成时静默跳过，0 消耗）；若 23:59 时离线或休眠，次日联网/打开应用时自动补齐昨日摘要\n• 保留原有签名、版本号递增、DB v8 与全部本地数据",
+  "apkSize": 3301936,
+  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.6.5/xiaoyang-app.apk",
+  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.6.5/apk/xiaoyang-app.apk",
+  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.6.5/apk/xiaoyang-app.apk",
+  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.6.5"
 }
