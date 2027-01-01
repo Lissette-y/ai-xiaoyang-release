@@ -1,9 +1,9 @@
 {
-  "version": "v2.8.1",
-  "notes": "• 小羊 XiaoYang v2.8.1 撤回互动小彩蛋升级：\n• 撤回消息新增 10% 概率“被 TA 眼尖瞥见”机制：\n  - 90% 概率（撤回成功）：立即停止正在缓冲或生成的回复，后续上下文仅提示“撤回太快没来得及看清”，不传入撤回原话，也不参与记忆/日记关键词召回\n  - 10% 概率（依然被看到）：不中止当前连发缓冲或已发出的请求，消息依然会正常发送并触发回复；界面照常显示“你撤回了一条消息”不提前剧透，将原话标为“眼尖瞥见”传给 TA 自然接话\n• TA 自己害羞撤回的消息仍保持 TA 自己记得原话\n• 保留原有签名、版本号递增、DB v8 与全部本地数据",
-  "apkSize": 3314728,
-  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.8.1/xiaoyang-app.apk",
-  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.8.1/apk/xiaoyang-app.apk",
-  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.8.1/apk/xiaoyang-app.apk",
-  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.8.1"
+  "version": "v2.8.2",
+  "notes": "• 小羊 XiaoYang v2.8.2 外卖配额口径细化：\n• 外卖分类规则调整：普通外卖 ≤¥25 计入「日常饮食」（不占外食零食配额），外卖超过 ¥25（>¥25）才计入「外食零食」配额\n• 奶茶/零食/夜宵/外食聚餐仍无论金额统一计入「外食零食」\n• 同步覆盖：AI 聊天自动记账与冷静箱（提示词 + Schema + 本地代码兜底）、钱包首页配额标签、以及手动记账与消费申请弹窗的分类说明和自动切换（仍支持手动点选改选）\n• 保留原有签名、版本号递增、DB v8 与全部本地数据",
+  "apkSize": 3316252,
+  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.8.2/xiaoyang-app.apk",
+  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.8.2/apk/xiaoyang-app.apk",
+  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.8.2/apk/xiaoyang-app.apk",
+  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.8.2"
 }
