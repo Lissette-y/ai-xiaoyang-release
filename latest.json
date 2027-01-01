@@ -1,9 +1,9 @@
 {
-  "version": "v2.8.0",
-  "notes": "• 小羊 XiaoYang v2.8.0 代码质量全面优化与三项实用新功能：\n• 返回键完善：支持优先关闭微信气泡长按菜单与 4 位隐私锁屏密码盘\n• 增量同步完善：后台自动写完日记或发完朋友圈后，切回前台自动增量刷新列表\n• 钱包删除联动：删除尚未还清的「待收回借款」时自动回滚关联的额度扣减，避免重复调整\n• 自动日记门槛校准：按真实「你来我往」对话轮数满 5 轮计数（而非单边连发 5 条气泡）\n• 性能与存储优化：SQLite 开启 WAL 日志模式；透明 PNG 压缩为 JPEG 时自动铺白底；移除启动时对旧小剧场表的无效查询（保留表与老备份兼容）\n• 新增钱包「上月复盘」可折叠卡片：一键统计上月支出、双配额守住情况与冷静箱省下金额，并可发到微信让 TA 复盘夸夸\n• 新增日记本「情绪日历」标签页：月历直观展示每天的日记与摘要心情，点日期即可翻看与朗读\n• 新增图片「保存到手机相册」：聊天查看大图与共享相册预览均支持一键保存至 Pictures/XiaoYang\n• 保留原有签名、版本号递增、DB v8 与全部本地数据",
-  "apkSize": 3313708,
-  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.8.0/xiaoyang-app.apk",
-  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.8.0/apk/xiaoyang-app.apk",
-  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.8.0/apk/xiaoyang-app.apk",
-  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.8.0"
+  "version": "v2.8.1",
+  "notes": "• 小羊 XiaoYang v2.8.1 撤回互动小彩蛋升级：\n• 撤回消息新增 10% 概率“被 TA 眼尖瞥见”机制：\n  - 90% 概率（撤回成功）：立即停止正在缓冲或生成的回复，后续上下文仅提示“撤回太快没来得及看清”，不传入撤回原话，也不参与记忆/日记关键词召回\n  - 10% 概率（依然被看到）：不中止当前连发缓冲或已发出的请求，消息依然会正常发送并触发回复；界面照常显示“你撤回了一条消息”不提前剧透，将原话标为“眼尖瞥见”传给 TA 自然接话\n• TA 自己害羞撤回的消息仍保持 TA 自己记得原话\n• 保留原有签名、版本号递增、DB v8 与全部本地数据",
+  "apkSize": 3314728,
+  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.8.1/xiaoyang-app.apk",
+  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.8.1/apk/xiaoyang-app.apk",
+  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.8.1/apk/xiaoyang-app.apk",
+  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.8.1"
 }
