@@ -1,9 +1,9 @@
 {
-  "version": "v2.6.7",
-  "notes": "• 小羊 XiaoYang v2.6.7 省额度每日摘要回调、情绪连发去上限与记忆日期明确化：\n• 每日摘要恢复随日常记忆提炼顺带生成（零额外请求，更省额度），移除独立 23:59 定时任务\n• 进一步放开微信动态回复节奏：冷战/赌气时可只发 1 条极短或单字气泡；日常聊天自然起伏（可发 1～5 条多段）；吵架/吃醋/暧昧/强烈情绪时彻底取消条数与字数上限，可长文深说也可追着连发多条\n• 涉及日期事件的记忆自动换算为明确具体日期（如 YYYY-MM-DD），不再留下「昨天/明天/下周」等容易过期的模糊词，无损合并读取库时也会原样保留具体日期\n• 保留原有签名、版本号递增、DB v8 与全部本地数据",
-  "apkSize": 3297512,
-  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.6.7/xiaoyang-app.apk",
-  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.6.7/apk/xiaoyang-app.apk",
-  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.6.7/apk/xiaoyang-app.apk",
-  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.6.7"
+  "version": "v2.7.0",
+  "notes": "• 小羊 XiaoYang v2.7.0 省额度缓存保护、日记全时段覆盖与零消耗按需召回：\n• 日记读取范围升级为「自上一篇日记至今（最多 72 条）」，不再漏掉昨晚 21:30 之后的聊天；同时将写日记思考档位调为 low，整体更省额度\n• 隐式前缀缓存保护：将动态变化的「近几日相处摘要」移出 systemInstruction 放到动态输入区，让主聊系统前缀更稳定，更好命中缓存折扣\n• 零消耗本地日期/日记/摘要联动召回：聊到「昨天 / 前天 / 上周五 / 某月某日 / 节日 / 纪念日」或提到「日记」时，自动在手机本地解析并按需带出当天的记忆、每日摘要与私密日记；平时闲聊 0 额外 token\n• 朋友圈与 TA 的小笔记按需召回：聊到相关话题或关键词命中时才临时带入最近动态/评论或小笔记，消除串台感\n• 合并更新读取库时，超过 14 天的非置顶一次性小事自动降权移出常驻 Top 15（保留原记录与具体日期，按日期/关键词仍可召回）\n• 保留原有签名、版本号递增、DB v8 与全部本地数据",
+  "apkSize": 3305900,
+  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.7.0/xiaoyang-app.apk",
+  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.7.0/apk/xiaoyang-app.apk",
+  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.7.0/apk/xiaoyang-app.apk",
+  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.7.0"
 }
