@@ -1,9 +1,9 @@
 {
-  "version": "v2.7.1",
-  "notes": "• 小羊 XiaoYang v2.7.1 后台回复短时保活与中断恢复：\n• 新增进程级 ChatReplyManager 与短时 dataSync 前台保活服务 ChatReplyService：仅在切后台等待回复期间临时维持连接与唤醒锁（无声无震动），回复落库并弹出正式消息通知后立即自动停止；即使页面在后台被回收也不会中断或丢消息\n• 新增「上次回复似乎被打断了」兜底按钮：若断网或强杀导致中断，重开微信时底部提示一键让 TA 继续回复（可忽略，不会擅自自动重发浪费额度）\n• 保留原有签名、版本号递增、DB v8 与全部本地数据",
-  "apkSize": 3309592,
-  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.7.1/xiaoyang-app.apk",
-  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.7.1/apk/xiaoyang-app.apk",
-  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.7.1/apk/xiaoyang-app.apk",
-  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.7.1"
+  "version": "v2.7.2",
+  "notes": "• 小羊 XiaoYang v2.7.2 取消子应用底部模拟返回横条：\n• 移除子应用底部的模拟横条，彻底解决打字弹键盘时横条浮在输入法上方的问题\n• 保留左上角「‹ 桌面」、左边缘侧滑返回、手机系统返回手势及下拉控制中心多任务入口；桌面与锁屏指示条不变\n• 保留原有签名、版本号递增、DB v8 与全部本地数据",
+  "apkSize": 3308812,
+  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.7.2/xiaoyang-app.apk",
+  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.7.2/apk/xiaoyang-app.apk",
+  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.7.2/apk/xiaoyang-app.apk",
+  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.7.2"
 }
