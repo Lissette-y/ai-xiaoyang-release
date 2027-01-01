@@ -1,9 +1,9 @@
 {
-  "version": "v2.6.5",
-  "notes": "• 小羊 XiaoYang v2.6.5 每日摘要改为每天 23:59 定时生成：\n• 解耦记忆提炼与每日摘要：日常自动/手动「提炼新记忆」仅负责长期记忆提取，不再提前生成或覆盖今日摘要\n• 新增独立 DailySummaryWorker：每天 23:59 自动汇总当日全部聊天记录生成「每日摘要」（当天无消息或已生成时静默跳过，0 消耗）；若 23:59 时离线或休眠，次日联网/打开应用时自动补齐昨日摘要\n• 保留原有签名、版本号递增、DB v8 与全部本地数据",
-  "apkSize": 3301936,
-  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.6.5/xiaoyang-app.apk",
-  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.6.5/apk/xiaoyang-app.apk",
-  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.6.5/apk/xiaoyang-app.apk",
-  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.6.5"
+  "version": "v2.6.6",
+  "notes": "• 小羊 XiaoYang v2.6.6 更真实的动态回复节奏与长度：\n• 打破每轮固定 3～4 条气泡的机械感，改为根据情绪与语境大幅度动态调整条数与字数：\n• 冷战 / 赌气 / 犯困 / 简单附和时，只发 1 条极短气泡甚至单字（如「嗯」「哦」「行」「？」）\n• 日常闲聊在 1～3 条之间自然起伏；吵架理论 / 吃醋哄人 / 撩拨暧昧 / 深度走心 / 兴奋分享时自动解除字数限制，可发连贯分段长消息或 4～7 条短长交错气泡\n• 同步更新响应 Schema 描述；保留原有签名、版本号递增、DB v8 与全部本地数据",
+  "apkSize": 3302796,
+  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.6.6/xiaoyang-app.apk",
+  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.6.6/apk/xiaoyang-app.apk",
+  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.6.6/apk/xiaoyang-app.apk",
+  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.6.6"
 }
