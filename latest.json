@@ -1,9 +1,9 @@
 {
-  "version": "v2.8.2",
-  "notes": "• 小羊 XiaoYang v2.8.2 外卖配额口径细化：\n• 外卖分类规则调整：普通外卖 ≤¥25 计入「日常饮食」（不占外食零食配额），外卖超过 ¥25（>¥25）才计入「外食零食」配额\n• 奶茶/零食/夜宵/外食聚餐仍无论金额统一计入「外食零食」\n• 同步覆盖：AI 聊天自动记账与冷静箱（提示词 + Schema + 本地代码兜底）、钱包首页配额标签、以及手动记账与消费申请弹窗的分类说明和自动切换（仍支持手动点选改选）\n• 保留原有签名、版本号递增、DB v8 与全部本地数据",
-  "apkSize": 3316252,
-  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.8.2/xiaoyang-app.apk",
-  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.8.2/apk/xiaoyang-app.apk",
-  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.8.2/apk/xiaoyang-app.apk",
-  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.8.2"
+  "version": "v2.9.0",
+  "notes": "• 小羊 XiaoYang v2.9.0 全面优化与四项新功能：\n• 后台回复同步完善：切后台期间若完成消费审批、记账、调额或冷静箱写入，切回前台自动同步钱包数据与审批卡片状态\n• 静默通知彻底生效：切换至无声无震动高优弹窗渠道并清理旧震动渠道，后台只弹横幅不打扰\n• 红包消息绑定与数据一致性：前台收到红包自动回绑流水 ID；备份恢复保留原消息与流水 ID；日记列表统一返回 120 篇；主动消息复用后台持久化逻辑并支持表情包与拍一拍\n• 性能与代码瘦身：AI 生图先降采样再铺白底压缩以降低内存峰值并防透明黑底；时钟定时器后台自动暂停并按页面按需刷新；清理旧小剧场桥接死代码（保留表与老备份兼容）\n• 新增钱包流水「编辑」：支出与审批单支持随时修改分类、名称、金额与备注，自动重算零花钱余额与配额进度\n• 新增撤回「重新编辑」与引用跳转：自己撤回文字后支持一键填回输入框（不剧透是否被瞥见）；点击气泡引用框可平滑跳回并高亮原消息\n• 新增冲动冷静箱到期静默通知：满冷静期后由本地心跳推送提醒并直达钱包（0 额外额度）\n• 新增纪念日当天主动祝福：周年、百日与倒数日当天主动触发纪念日祝福提醒\n• 保留原有签名、版本号递增、DB v8 与全部本地数据",
+  "apkSize": 3319712,
+  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.9.0/xiaoyang-app.apk",
+  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.9.0/apk/xiaoyang-app.apk",
+  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.9.0/apk/xiaoyang-app.apk",
+  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.9.0"
 }
