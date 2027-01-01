@@ -1,9 +1,9 @@
 {
-  "version": "v2.6.2",
-  "notes": "• 小羊 XiaoYang v2.6.2 界面排版修复：\n• 修复钱包页面「月份切换栏」在内容超出屏幕高度时被 Flexbox 压扁成细缝的问题\n• 同步修复子应用页面横向筛选标签栏（如记忆库分类筛选）的收缩折叠问题（补齐 flex-shrink: 0）\n• 保留原有签名、版本号递增与全部本地数据",
-  "apkSize": 3287272,
-  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.6.2/xiaoyang-app.apk",
-  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.6.2/apk/xiaoyang-app.apk",
-  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.6.2/apk/xiaoyang-app.apk",
-  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.6.2"
+  "version": "v2.6.3",
+  "notes": "• 小羊 XiaoYang v2.6.3 消息回复通知升级（无额外提示音与震动）：\n• 切到后台 / 锁屏等回复时：回复到达后直接在本地 SQLite 安全入库、更新未读红点与桌面小组件，并弹出系统通知（点击直达微信）；切出 App 时若防抖倒计时尚未结束且输入框为空，也会自动提交请求避免漏回\n• 在小手机内切到其他页面（桌面 / 钱包 / 朋友圈 / 日记等）时：顶部滑出应用内微信消息横幅（静默弹出，点击直达微信，4.2 秒自动收起）并同步未读红点\n• 停留在微信聊天界面时不弹横幅打扰，进入聊天或读取新消息后自动清除未读数与系统通知\n• 保留原有签名、版本号递增与全部本地数据",
+  "apkSize": 3289992,
+  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.6.3/xiaoyang-app.apk",
+  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.6.3/apk/xiaoyang-app.apk",
+  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.6.3/apk/xiaoyang-app.apk",
+  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.6.3"
 }
