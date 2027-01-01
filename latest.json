@@ -1,9 +1,9 @@
 {
-  "version": "v2.6.1",
-  "notes": "• 小羊 XiaoYang v2.6.1 钱包默认配额微调：\n• 外食零食配额默认上限由 ¥600 调整为 ¥650（娱乐配额默认 ¥500、每月零花钱总额默认 ¥2,000、理财提醒阈值默认 30%、日常饮食与交通日用不设上限）\n• 仅作为新初始化或缺少该字段时的默认值，绝不覆盖手机里已保存的个人钱包设置；保留原有签名与全部本地数据",
-  "apkSize": 3287252,
-  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.6.1/xiaoyang-app.apk",
-  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.6.1/apk/xiaoyang-app.apk",
-  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.6.1/apk/xiaoyang-app.apk",
-  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.6.1"
+  "version": "v2.6.2",
+  "notes": "• 小羊 XiaoYang v2.6.2 界面排版修复：\n• 修复钱包页面「月份切换栏」在内容超出屏幕高度时被 Flexbox 压扁成细缝的问题\n• 同步修复子应用页面横向筛选标签栏（如记忆库分类筛选）的收缩折叠问题（补齐 flex-shrink: 0）\n• 保留原有签名、版本号递增与全部本地数据",
+  "apkSize": 3287272,
+  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.6.2/xiaoyang-app.apk",
+  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.6.2/apk/xiaoyang-app.apk",
+  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.6.2/apk/xiaoyang-app.apk",
+  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.6.2"
 }
