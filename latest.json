@@ -1,9 +1,9 @@
 {
-  "version": "v2.6.3",
-  "notes": "• 小羊 XiaoYang v2.6.3 消息回复通知升级（无额外提示音与震动）：\n• 切到后台 / 锁屏等回复时：回复到达后直接在本地 SQLite 安全入库、更新未读红点与桌面小组件，并弹出系统通知（点击直达微信）；切出 App 时若防抖倒计时尚未结束且输入框为空，也会自动提交请求避免漏回\n• 在小手机内切到其他页面（桌面 / 钱包 / 朋友圈 / 日记等）时：顶部滑出应用内微信消息横幅（静默弹出，点击直达微信，4.2 秒自动收起）并同步未读红点\n• 停留在微信聊天界面时不弹横幅打扰，进入聊天或读取新消息后自动清除未读数与系统通知\n• 保留原有签名、版本号递增与全部本地数据",
-  "apkSize": 3289992,
-  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.6.3/xiaoyang-app.apk",
-  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.6.3/apk/xiaoyang-app.apk",
-  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.6.3/apk/xiaoyang-app.apk",
-  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.6.3"
+  "version": "v2.6.4",
+  "notes": "• 小羊 XiaoYang v2.6.4 撤回中止回复与红包 24 小时过期退回：\n• 撤回消息可停止生成回答：在 TA 正在输入回复或防抖倒计时期间长按「撤回」，会立即中止本次网络请求、清除输入中状态并丢弃迟到响应（不会改动钱包、消息或弹通知），也不会误伤之后新发的消息\n• 红包超过 24 小时未领取自动退回：TA 发出的红包若 24 小时内未领取，会自动标记为「已过期 · 已退回」，若属于当月则等额退回 TA 代管余额；钱包流水同步显示「已过期退回」，严格幂等不重复退回（删除已过期流水也不会重复退额）\n• 聊天卡片与 AI 感知同步更新，点击过期红包会提示已自动退回；保留原有签名、版本号递增与全部本地数据",
+  "apkSize": 3296672,
+  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.6.4/xiaoyang-app.apk",
+  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.6.4/apk/xiaoyang-app.apk",
+  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.6.4/apk/xiaoyang-app.apk",
+  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.6.4"
 }
