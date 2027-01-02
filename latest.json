@@ -1,9 +1,9 @@
 {
-  "version": "v2.10.1",
-  "notes": "• 小羊 XiaoYang v2.10.1 克制 AI 引用回复频率：\n• 收紧提示词与 Schema 约束：90% 以上普通回复不再引用，仅在对方连发多条或需要翻回前面某句时偶尔点名引用\n• 前后台统一增加代码级防刷屏守卫（sanitizeQuotesInOutMessages）：\n  - 绝不引用紧挨着回复的最后一条消息\n  - 单轮最多只引用 1 条气泡\n  - 上一轮刚引用过且对方未连发满 3 条时，本轮自动忽略引用\n• 保留原有签名、版本号递增、DB v8 与全部本地数据",
-  "apkSize": 3334208,
-  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.10.1/xiaoyang-app.apk",
-  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.10.1/apk/xiaoyang-app.apk",
-  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.10.1/apk/xiaoyang-app.apk",
-  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.10.1"
+  "version": "v2.11.0",
+  "notes": "• 小羊 XiaoYang v2.11.0 偷看心声 + 双层「查 TA 的手机」上线：\n• 新增「💭 偷看 TA 的心声」（0 额外请求）：每轮聊天隐藏记录一句 TA 没说出口的内心 OS，平时不显示，长按 TA 气泡点「心声」即可偷看\n• 新增双层「查 TA 的手机」（按需点击生成，平时 0 消耗），替换桌面第 2 页重复图标为「浏览器」与「购物」，并在「相册」「备忘录」中打通联动：\n  - 公开区（随时随便翻）：日常浏览记录、TA 的购物车、日常随手拍（支持一键让 TA 拍出来）\n  - 私密区（需去微信哄 TA 才解锁）：浏览器无痕搜索、私密收藏夹、隐藏私密相册（高画面感文字卡片）、加密备忘与阴暗草稿\n• 新增 privacy_action 互动解锁：点开上锁区可一键跳转微信哄 TA，TA 按人设与心情决定嘴硬拒绝或限时解锁（默认 30 分钟后自动重新上锁），解锁后聊天内出现可点击直达胶囊\n• 保留原有签名、版本号递增、DB v8 与全部本地数据（peekPhone 同步兼容备份导入导出）",
+  "apkSize": 3350815,
+  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.11.0/xiaoyang-app.apk",
+  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.11.0/apk/xiaoyang-app.apk",
+  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.11.0/apk/xiaoyang-app.apk",
+  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.11.0"
 }
