@@ -1,9 +1,9 @@
 {
-  "version": "v2.11.0",
-  "notes": "• 小羊 XiaoYang v2.11.0 偷看心声 + 双层「查 TA 的手机」上线：\n• 新增「💭 偷看 TA 的心声」（0 额外请求）：每轮聊天隐藏记录一句 TA 没说出口的内心 OS，平时不显示，长按 TA 气泡点「心声」即可偷看\n• 新增双层「查 TA 的手机」（按需点击生成，平时 0 消耗），替换桌面第 2 页重复图标为「浏览器」与「购物」，并在「相册」「备忘录」中打通联动：\n  - 公开区（随时随便翻）：日常浏览记录、TA 的购物车、日常随手拍（支持一键让 TA 拍出来）\n  - 私密区（需去微信哄 TA 才解锁）：浏览器无痕搜索、私密收藏夹、隐藏私密相册（高画面感文字卡片）、加密备忘与阴暗草稿\n• 新增 privacy_action 互动解锁：点开上锁区可一键跳转微信哄 TA，TA 按人设与心情决定嘴硬拒绝或限时解锁（默认 30 分钟后自动重新上锁），解锁后聊天内出现可点击直达胶囊\n• 保留原有签名、版本号递增、DB v8 与全部本地数据（peekPhone 同步兼容备份导入导出）",
-  "apkSize": 3350815,
-  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.11.0/xiaoyang-app.apk",
-  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.11.0/apk/xiaoyang-app.apk",
-  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.11.0/apk/xiaoyang-app.apk",
-  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.11.0"
+  "version": "v2.12.0",
+  "notes": "• 小羊 XiaoYang v2.12.0 第二阶段（交换日记 / 时钟 / 音乐 / 周期）与界面焕新：\n• 界面美化（融合「拾光」薄荷白瓷质感与简洁系统卡片）：\n  - 保留桌面、锁屏、钱包的深翠玻璃与微信/朋友圈原生外观\n  - 设置、浏览器、购物、相册、日记、记忆库、纪念日、档案及新增应用全面升级为浅色白瓷圆角卡片与柔和阴影，自动适配深色状态栏图标\n  - 设置页新增顶部搜索筛选胶囊；相册升级为日期分组网格 + 底部悬浮毛玻璃胶囊切换条\n• 新增「✍️ 交换日记」：你也可以写自己的日记并在任意日记篇末贴回应/批注，情绪日历同步标记，TA 写新日记或聊到当天时会自然读取与回应\n• 新增「⏱️ 时钟 & 一起自习室」（替换桌面第 2 页重复的语音通话图标）：\n  - 闹钟与 TA 作息预览、指针式世界时钟、高精度秒表计次、后台不走偏的专注倒计时与自习室联动（完成后可让 TA 在微信夸你或监督）\n• 新增独立「🎧 音乐」应用：支持导入本地音频播放（旋转黑胶与进度控制）及粘贴外部音乐分享文案识别；开启「和 TA 一起听」后聊天 0 额外调用同步感知曲目，支持按需让 TA 推歌\n• 新增「🌙 周期记录」：纯本地记录经期与每日状态并自动推算下次预计时间；仅在经期中或预计前 2 天向聊天提供 1 行极度克制的备忘，绝不机械叮嘱\n• 保持原有签名、包名、DB v8 与全部本地数据无损升级（lifeState 完整兼容备份导出与导入）",
+  "apkSize": 3382137,
+  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.12.0/xiaoyang-app.apk",
+  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.12.0/apk/xiaoyang-app.apk",
+  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.12.0/apk/xiaoyang-app.apk",
+  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.12.0"
 }
