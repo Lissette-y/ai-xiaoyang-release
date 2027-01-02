@@ -1,9 +1,9 @@
 {
-  "version": "v2.9.0",
-  "notes": "• 小羊 XiaoYang v2.9.0 全面优化与四项新功能：\n• 后台回复同步完善：切后台期间若完成消费审批、记账、调额或冷静箱写入，切回前台自动同步钱包数据与审批卡片状态\n• 静默通知彻底生效：切换至无声无震动高优弹窗渠道并清理旧震动渠道，后台只弹横幅不打扰\n• 红包消息绑定与数据一致性：前台收到红包自动回绑流水 ID；备份恢复保留原消息与流水 ID；日记列表统一返回 120 篇；主动消息复用后台持久化逻辑并支持表情包与拍一拍\n• 性能与代码瘦身：AI 生图先降采样再铺白底压缩以降低内存峰值并防透明黑底；时钟定时器后台自动暂停并按页面按需刷新；清理旧小剧场桥接死代码（保留表与老备份兼容）\n• 新增钱包流水「编辑」：支出与审批单支持随时修改分类、名称、金额与备注，自动重算零花钱余额与配额进度\n• 新增撤回「重新编辑」与引用跳转：自己撤回文字后支持一键填回输入框（不剧透是否被瞥见）；点击气泡引用框可平滑跳回并高亮原消息\n• 新增冲动冷静箱到期静默通知：满冷静期后由本地心跳推送提醒并直达钱包（0 额外额度）\n• 新增纪念日当天主动祝福：周年、百日与倒数日当天主动触发纪念日祝福提醒\n• 保留原有签名、版本号递增、DB v8 与全部本地数据",
-  "apkSize": 3319712,
-  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.9.0/xiaoyang-app.apk",
-  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.9.0/apk/xiaoyang-app.apk",
-  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.9.0/apk/xiaoyang-app.apk",
-  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.9.0"
+  "version": "v2.9.1",
+  "notes": "• 小羊 XiaoYang v2.9.1 后台保活放行与前台自动补检兜底：\n• 设置页新增「一键电池无限制」直达系统授权弹窗，并实时显示通知与电池白名单放行状态，附带「去系统页开自启动」快捷入口与国产系统防清后台小贴士\n• 新增打开 App（切回前台）时的安静自动补检（带节流与并发防重锁）：\n  - 冷静箱到期提醒补检（0 额外消耗）\n  - 若开启自动写日记且昨晚聊满 5 轮却因清后台漏写，自动按昨天日期与当天对话记录补写一次（已存在或少于 5 轮绝不重复消耗额度）\n  - 低频自动朋友圈仅在严重超期（≥72 小时）时顺带补检\n• 每次回到前台自动重新确认定时任务调度存活\n• 保留原有签名、版本号递增、DB v8 与全部本地数据",
+  "apkSize": 3322712,
+  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.9.1/xiaoyang-app.apk",
+  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.9.1/apk/xiaoyang-app.apk",
+  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.9.1/apk/xiaoyang-app.apk",
+  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.9.1"
 }
