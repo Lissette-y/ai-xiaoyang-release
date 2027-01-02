@@ -1,9 +1,9 @@
 {
-  "version": "v2.9.1",
-  "notes": "• 小羊 XiaoYang v2.9.1 后台保活放行与前台自动补检兜底：\n• 设置页新增「一键电池无限制」直达系统授权弹窗，并实时显示通知与电池白名单放行状态，附带「去系统页开自启动」快捷入口与国产系统防清后台小贴士\n• 新增打开 App（切回前台）时的安静自动补检（带节流与并发防重锁）：\n  - 冷静箱到期提醒补检（0 额外消耗）\n  - 若开启自动写日记且昨晚聊满 5 轮却因清后台漏写，自动按昨天日期与当天对话记录补写一次（已存在或少于 5 轮绝不重复消耗额度）\n  - 低频自动朋友圈仅在严重超期（≥72 小时）时顺带补检\n• 每次回到前台自动重新确认定时任务调度存活\n• 保留原有签名、版本号递增、DB v8 与全部本地数据",
-  "apkSize": 3322712,
-  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.9.1/xiaoyang-app.apk",
-  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.9.1/apk/xiaoyang-app.apk",
-  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.9.1/apk/xiaoyang-app.apk",
-  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.9.1"
+  "version": "v2.9.2",
+  "notes": "• 小羊 XiaoYang v2.9.2 现役模型库补全与实时拉取：\n• 补齐现役 Gemini / Gemma 快捷芯片：\n  - 主聊模型：新增 gemini-4-hydrogen、gemini-3.8-flash、gemini-3.5-flash-lite、gemma-4-31b-it\n  - 记忆模型：新增 gemini-3.1-flash-lite、gemini-3.8-flash、gemma-4-26b-a4b-it\n  - 生图模型：新增 gemini-3.1-flash-image、gemini-3-pro-image（并为 nano-banana-3 标注付费旗舰）\n• 思考深度扩展至 5 档（minimal / low / medium / high / xhigh），控制中心同步显示；后台自动按模型兼容性安全映射（Gemini 4 的 minimal 自动降为 low，非 Gemini 4 的 xhigh 自动降为 high，Gemma 跳过 thinking_level）\n• 新增「拉取可用模型」按钮（调用官方 GET /v1beta/models 元数据接口，0 额度消耗）：支持按聊天/记忆、生图、语音 TTS、全部筛选与关键词搜索，一键填入对应模型框\n• 保留原有签名、版本号递增、DB v8 与全部本地数据",
+  "apkSize": 3326780,
+  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.9.2/xiaoyang-app.apk",
+  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.9.2/apk/xiaoyang-app.apk",
+  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.9.2/apk/xiaoyang-app.apk",
+  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.9.2"
 }
