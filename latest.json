@@ -1,9 +1,9 @@
 {
-  "version": "v2.12.0",
-  "notes": "• 小羊 XiaoYang v2.12.0 第二阶段（交换日记 / 时钟 / 音乐 / 周期）与界面焕新：\n• 界面美化（融合「拾光」薄荷白瓷质感与简洁系统卡片）：\n  - 保留桌面、锁屏、钱包的深翠玻璃与微信/朋友圈原生外观\n  - 设置、浏览器、购物、相册、日记、记忆库、纪念日、档案及新增应用全面升级为浅色白瓷圆角卡片与柔和阴影，自动适配深色状态栏图标\n  - 设置页新增顶部搜索筛选胶囊；相册升级为日期分组网格 + 底部悬浮毛玻璃胶囊切换条\n• 新增「✍️ 交换日记」：你也可以写自己的日记并在任意日记篇末贴回应/批注，情绪日历同步标记，TA 写新日记或聊到当天时会自然读取与回应\n• 新增「⏱️ 时钟 & 一起自习室」（替换桌面第 2 页重复的语音通话图标）：\n  - 闹钟与 TA 作息预览、指针式世界时钟、高精度秒表计次、后台不走偏的专注倒计时与自习室联动（完成后可让 TA 在微信夸你或监督）\n• 新增独立「🎧 音乐」应用：支持导入本地音频播放（旋转黑胶与进度控制）及粘贴外部音乐分享文案识别；开启「和 TA 一起听」后聊天 0 额外调用同步感知曲目，支持按需让 TA 推歌\n• 新增「🌙 周期记录」：纯本地记录经期与每日状态并自动推算下次预计时间；仅在经期中或预计前 2 天向聊天提供 1 行极度克制的备忘，绝不机械叮嘱\n• 保持原有签名、包名、DB v8 与全部本地数据无损升级（lifeState 完整兼容备份导出与导入）",
-  "apkSize": 3382137,
-  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.12.0/xiaoyang-app.apk",
-  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.12.0/apk/xiaoyang-app.apk",
-  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.12.0/apk/xiaoyang-app.apk",
-  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.12.0"
+  "version": "v2.13.0",
+  "notes": "• 小羊 XiaoYang v2.13.0 极简白瓷界面重塑 + 真实电量 / 语音条 / 投喂卡 / 慢信箱 / 恋爱清单 / 查手机短信通话：\n• 全新极简白瓷界面重塑（参考 HyperOS 2 × iOS 18 × 杂志风排版）：\n  - 彻底移除旧版杂色底与冗余边框，浅色子应用统一为 #F6F6F8 极简画布 + 无边框浮层白卡 + 大号无衬线标题 + 克制墨黑/钴蓝强调色\n  - 底部悬浮胶囊导航与音乐播放器全面更换为极细单色 SVG 图标；日记与信箱采用暖白信纸衬线排版\n  - 保留桌面、锁屏、钱包的深翠玻璃与微信/朋友圈原生外观\n• 真实手机电量与状态感知（0 额外权限）：状态栏显示手机真实电量与充电状态；仅在电量 ≤ 15% 且未充电、或凌晨 1～4 点时才极克制地提示 TA\n• 单向外卖/小礼物投喂卡（极度克制，不扣真实零花钱）：仅在喊饿、疲惫、生理期或特殊时刻偶发，收到后可轻点签收\n• 仿真微信语音条（默认免费文字转写，0 TTS 消耗）：点击展开文字，想听声音时再点「播放原声」按需合成\n• 新增「信箱」（慢信 & 时光胶囊）：可随时请 TA 寄一封手写感长信，或封存一封设定启封日期的未来时光信\n• 新增「恋爱清单」（纪念日第 2 个 Tab）：内置 50 件可自定义共同心愿，支持打勾、日期、感想与纪念照片\n• 查手机补完「信息」应用：新增公开短信收件箱、通话记录与需哄 TA 解锁的加密短信；桌面第 2 页整齐扩展为 2×4 共 8 枚无重复图标\n• 保持原有签名、包名、DB v8 与全部本地数据无损升级（lifeState 与 peekPhone 完整兼容备份导入导出）",
+  "apkSize": 3396049,
+  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.13.0/xiaoyang-app.apk",
+  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.13.0/apk/xiaoyang-app.apk",
+  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.13.0/apk/xiaoyang-app.apk",
+  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.13.0"
 }
