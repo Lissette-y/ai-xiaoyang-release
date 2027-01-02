@@ -1,9 +1,9 @@
 {
-  "version": "v2.9.2",
-  "notes": "• 小羊 XiaoYang v2.9.2 现役模型库补全与实时拉取：\n• 补齐现役 Gemini / Gemma 快捷芯片：\n  - 主聊模型：新增 gemini-4-hydrogen、gemini-3.8-flash、gemini-3.5-flash-lite、gemma-4-31b-it\n  - 记忆模型：新增 gemini-3.1-flash-lite、gemini-3.8-flash、gemma-4-26b-a4b-it\n  - 生图模型：新增 gemini-3.1-flash-image、gemini-3-pro-image（并为 nano-banana-3 标注付费旗舰）\n• 思考深度扩展至 5 档（minimal / low / medium / high / xhigh），控制中心同步显示；后台自动按模型兼容性安全映射（Gemini 4 的 minimal 自动降为 low，非 Gemini 4 的 xhigh 自动降为 high，Gemma 跳过 thinking_level）\n• 新增「拉取可用模型」按钮（调用官方 GET /v1beta/models 元数据接口，0 额度消耗）：支持按聊天/记忆、生图、语音 TTS、全部筛选与关键词搜索，一键填入对应模型框\n• 保留原有签名、版本号递增、DB v8 与全部本地数据",
-  "apkSize": 3326780,
-  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.9.2/xiaoyang-app.apk",
-  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.9.2/apk/xiaoyang-app.apk",
-  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.9.2/apk/xiaoyang-app.apk",
-  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.9.2"
+  "version": "v2.10.0",
+  "notes": "• 小羊 XiaoYang v2.10.0 活人感三项升级：\n• 新增 TA 主动「引用回复」：回复消息时支持通过 quote_msg_id 引用你前面发过的具体气泡（连发多条接梗更自然），点击引用框可直接跳回原消息\n• 新增「时间差感知 + 上一轮状态延续」：每轮自动告知距上一轮对话间隔时间及 TA 上一轮实时状态与心情，告别刚说在忙下一句失忆\n• 新增「时间氛围 + 按需查天气」：本地零消耗感知工作日/周末与时段氛围；可在设置选填所在城市（默认留空，免费无 Key 查询 Open-Meteo，30 分钟缓存），且仅在问好、出门、问穿搭/冷暖或久未联系（≥4 小时）时按需查询参考，绝不每轮硬提天气\n• 保留原有签名、版本号递增、DB v8 与全部本地数据",
+  "apkSize": 3333764,
+  "apkUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/download/v2.10.0/xiaoyang-app.apk",
+  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.10.0/apk/xiaoyang-app.apk",
+  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/ai-xiaoyang-release@v2.10.0/apk/xiaoyang-app.apk",
+  "htmlUrl": "https://github.com/Lissette-y/ai-xiaoyang-release/releases/tag/v2.10.0"
 }
